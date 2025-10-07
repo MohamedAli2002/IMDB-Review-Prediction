@@ -43,7 +43,7 @@ $ pip install -r requirements.txt
 ## Evaluation
 
 |Metric      | Random Forest   | XGBoost    |   Logistic Regression      |
-| :-------  | :------:        | -------:   |-------:                    |
+| :-------:  | :------:        | :-------:   |:-------:                    |
 | Accuracy  | 0.84            | 0.85       |0.87                        |
 | Precision | 0.84            | 0.84       |0.86                        |
 | Recall    | 0.83            | 0.87       |0.88                        |
